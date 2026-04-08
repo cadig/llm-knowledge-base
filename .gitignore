@@ -1,0 +1,35 @@
+# === Knowledge data (NEVER committed to main) ===
+# All raw sources, compiled wiki, and outputs are excluded.
+# The main branch is source code only — portable across knowledge bases.
+kb/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# === Environment and secrets ===
+.env
+.env.local
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Search index artifacts ===
+*.idx
+*.index
+
+# === Logs ===
+*.log

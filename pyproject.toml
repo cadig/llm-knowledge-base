@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-kb"
+version = "0.1.0"
+description = "LLM-maintained personal knowledge base system"
+requires-python = ">=3.11"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+dependencies = [
+    "click>=8.0",
+    "pyyaml>=6.0",
+    "python-frontmatter>=1.0",
+    "httpx>=0.24",
+    "markdownify>=0.11",
+    "readability-lxml>=0.8",
+    "rich>=13.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+search = [
+    "fastapi>=0.100",
+    "uvicorn>=0.23",
+    "jinja2>=3.1",
+    "markdown>=3.4",
+]
+pdf = [
+    "pymupdf4llm>=0.1",
+]
+docs = [
+    "mkdocs-material>=9.0",
+    "mkdocs-roamlinks-plugin>=0.1",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.scripts]
+kb = "src.cli:cli"
+
+[tool.setuptools]
+packages = ["src"]
+package-dir = {"" = "."}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
