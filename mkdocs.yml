@@ -1,0 +1,15 @@
+site_name: Knowledge Base
+site_url: http://localhost:8000
+docs_dir: kb/wiki
+theme:
+  name: material
+  features:
+    - search.suggest
+    - search.highlight
+    - navigation.instant
+    - navigation.sections
+    - toc.integrate
+    - content.code.copy
+plugins:
+  - search
+  - roamlinks
